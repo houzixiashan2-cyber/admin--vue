@@ -1,0 +1,272 @@
+/* AUTO-GENERATED: do not edit directly.
+   Source: src/style/skin.less
+*/
+[mine-skin="mine"] .arco-menu-light .arco-menu-item .arco-icon,
+[mine-skin="mine"] .arco-menu-inline-header .arco-icon {
+  color: var(--color-text-1);
+}
+[mine-skin="mine"] .arco-trigger-menu .arco-trigger-menu-has-icon .arco-trigger-menu-icon,
+[mine-skin="mine"] .sys-menus .arco-menu-icon .icon {
+  fill: var(--color-text-2);
+}
+[mine-skin="mine"] .arco-menu-light .arco-menu-item.arco-menu-selected .arco-icon {
+  color: rgb(var(--primary-6));
+}
+[mine-skin="mine"] .layout-banner-header .banner-menus li.active {
+  background-color: rgb(var(--primary-1));
+  color: rgb(var(--primary-6));
+  fill: rgb(var(--primary-6));
+}
+[mine-skin="mine"] .layout-columns-left-panel .sider {
+  background-color: var(--color-bg-1);
+}
+[mine-skin="mine"] .parent-menu {
+  color: var(--color-text-2);
+  fill: var(--color-text-2);
+}
+[mine-skin="mine"] .parent-menu:hover {
+  background-color: var(--color-fill-2);
+  fill: var(--color-text-2);
+}
+[mine-skin="mine"] .parent-menu.active {
+  background-color: rgb(var(--primary-1));
+  color: rgb(var(--primary-6));
+  fill: rgb(var(--primary-6));
+}
+[mine-skin="mine"] .sys-menus .arco-menu-item.arco-menu-selected .icon {
+  fill: rgb(var(--primary-6));
+}
+[mine-skin="city"] .main-container {
+  background-image: none !important;
+}
+[mine-skin="city"] .logo {
+  border-bottom: 0;
+}
+[mine-skin="city"] .sys-menus .arco-menu-icon .icon {
+  fill: #fff;
+}
+[mine-skin="city"] .layout-classic-header .layout-classic-header-container,
+[mine-skin="city"] .arco-layout-sider,
+[mine-skin="city"] .arco-layout-sider-light,
+[mine-skin="city"] .arco-menu-light,
+[mine-skin="city"] .tags-container,
+[mine-skin="city"] .tags-container .tags,
+[mine-skin="city"] .layout-banner-header {
+  background: none;
+}
+[mine-skin="city"] .tags-container {
+  border: 0;
+}
+[mine-skin="city"] .tags,
+[mine-skin="city"] .layout-banner-header {
+  border: 0;
+}
+[mine-skin="city"] .tags-container .tags {
+  border: 0px;
+}
+[mine-skin="city"] .logo span,
+[mine-skin="city"] .arco-breadcrumb div,
+[mine-skin="city"] .arco-breadcrumb-item:last-child .layout-banner-header .banner-menus li.active,
+[mine-skin="city"] .arco-menu-light .arco-menu-pop-header,
+[mine-skin="city"] .layout-banner-header .banner-menus li {
+  color: var(--color-white);
+  fill: var(--color-white);
+}
+[mine-skin="city"] .layout-banner-header .banner-menus li:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+[mine-skin="city"] .layout-banner-header .banner-menus li.active {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+[mine-skin="city"] .operation-area .arco-btn-secondary {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+[mine-skin="city"] .operation-area .arco-btn-secondary:hover,
+[mine-skin="city"] .operation-area .arco-btn-secondary[type='button']:hover {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
+[mine-skin="city"] .arco-menu-light .arco-menu-item {
+  background-color: rgba(0, 0, 0, 0);
+  color: #fff;
+  fill: #fff;
+}
+[mine-skin="city"] .arco-menu-light .arco-menu-item:hover,
+[mine-skin="city"] .arco-menu-light .arco-menu-inline-header:hover,
+[mine-skin="city"] .arco-menu-light .arco-menu-item.arco-menu-selected {
+  background-color: rgba(0, 0, 0, 0.35);
+}
+[mine-skin="city"] .ma-menu .icon,
+[mine-skin="city"] .arco-menu-selected .icon {
+  fill: #fff;
+}
+[mine-skin="city"] .arco-menu-light .arco-menu-inline-header,
+[mine-skin="city"] .arco-menu-light .arco-menu-pop-header,
+[mine-skin="city"] .arco-menu-light .arco-menu-collapse-button,
+[mine-skin="city"] .arco-menu-light .arco-menu-collapse-button:hover {
+  background-color: rgba(255, 255, 255, 0);
+}
+[mine-skin="city"] .arco-menu-light .arco-menu-inline-header.arco-menu-selected:hover,
+[mine-skin="city"] .arco-menu-light .arco-menu-pop-header:hover,
+[mine-skin="city"] .arco-menu-light .arco-menu-pop-header.arco-menu-selected,
+[mine-skin="city"] .arco-menu-light.arco-menu-horizontal .arco-menu-pop-header.arco-menu-selected:hover {
+  background-color: rgba(0, 0, 0, 0.35);
+}
+[mine-skin="city"] .arco-menu-light .arco-menu-pop-header .arco-icon,
+[mine-skin="city"] .arco-menu-light .arco-menu-pop-header.arco-menu-selected .arco-menu-icon,
+[mine-skin="city"] .arco-menu-light .arco-menu-item .arco-icon,
+[mine-skin="city"] .arco-menu-light .arco-menu-item .arco-menu-icon,
+[mine-skin="city"] .arco-menu-light .arco-menu-inline-header .arco-icon,
+[mine-skin="city"] .arco-menu-light .arco-menu-inline-header {
+  color: #fff;
+}
+[mine-skin="city"] .layout-banner-header .banner-menus li.active {
+  background: rgb(var(--primary-6));
+}
+[mine-skin="city"] .work-area {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 4px;
+}
+[mine-skin="city"] .layout-columns-left-panel .menu-title {
+  height: 51px;
+  padding-left: 10px;
+  font-weight: bold;
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0);
+  border-bottom: none;
+}
+[mine-skin="city"] .layout-columns-right-panel,
+[mine-skin="city"] .layout-columns-right-panel .layout-header {
+  background-color: rgba(255, 255, 255, 0);
+  box-shadow: none;
+}
+[mine-skin="city"] .layout-columns-right-panel .work-area,
+[mine-skin="city"] .layout-columns-right-panel .layout-header .work-area {
+  height: calc(100% - 85px);
+}
+[mine-skin="city"] .layout-columns-left-panel .sider {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+[mine-skin="city"][arco-theme="dark"] .work-area {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+[mine-skin="city"][arco-theme="dark"] .arco-trigger-menu .arco-trigger-menu-has-icon .arco-trigger-menu-icon {
+  fill: #fff;
+}
+[mine-skin="businessGray"] .logo {
+  border-bottom: 0;
+}
+[mine-skin="businessGray"] .layout-classic-header .layout-classic-header-container,
+[mine-skin="businessGray"] .arco-layout-sider,
+[mine-skin="businessGray"] .arco-layout-sider-light,
+[mine-skin="businessGray"] .arco-menu-light,
+[mine-skin="businessGray"] .tags-container,
+[mine-skin="businessGray"] .tags-container .tags,
+[mine-skin="businessGray"] .layout-banner-header {
+  background: #2c3643;
+}
+[mine-skin="businessGray"] .tags-container {
+  border: 0;
+}
+[mine-skin="businessGray"] .tags-container .tags,
+[mine-skin="businessGray"] .layout-banner-header {
+  border: 0;
+}
+[mine-skin="businessGray"] .tags-container .tags {
+  border-top: 0px;
+}
+[mine-skin="businessGray"] .logo span,
+[mine-skin="businessGray"] .arco-breadcrumb div,
+[mine-skin="businessGray"] .arco-breadcrumb-item:last-child .layout-banner-header .banner-menus li.active,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-pop-header,
+[mine-skin="businessGray"] .sys-menus .arco-menu-icon .icon,
+[mine-skin="businessGray"] .layout-banner-header .banner-menus li {
+  color: var(--color-white);
+  fill: var(--color-white);
+}
+[mine-skin="businessGray"] .layout-banner-header .banner-menus li:hover,
+[mine-skin="businessGray"] .arco-menu-light.arco-menu-horizontal .arco-menu-pop-header.arco-menu-selected:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+[mine-skin="businessGray"] .layout-banner-header .banner-menus li.active {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+[mine-skin="businessGray"] .operation-area .arco-btn-secondary {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+[mine-skin="businessGray"] .operation-area .arco-btn-secondary:hover,
+[mine-skin="businessGray"] .operation-area .arco-btn-secondary[type='button']:hover {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-item {
+  background-color: rgba(0, 0, 0, 0);
+  color: #fff;
+  fill: #fff;
+}
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-item:hover,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-inline-header:hover,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-item.arco-menu-selected {
+  background-color: rgba(0, 0, 0, 0.35);
+}
+[mine-skin="businessGray"] .ma-menu .icon,
+[mine-skin="businessGray"] .arco-menu-selected .icon {
+  fill: #fff;
+}
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-inline-header,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-pop-header,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-collapse-button,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-collapse-button:hover {
+  background-color: rgba(255, 255, 255, 0);
+}
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-inline-header.arco-menu-selected:hover,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-pop-header:hover,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-pop-header.arco-menu-selected {
+  background-color: rgba(0, 0, 0, 0.35);
+}
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-pop-header .arco-icon,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-pop-header.arco-menu-selected .arco-menu-icon,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-item .arco-icon,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-item .arco-menu-icon,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-inline-header .arco-icon,
+[mine-skin="businessGray"] .arco-menu-light .arco-menu-inline-header {
+  color: #fff;
+}
+[mine-skin="businessGray"] .layout-banner-header .banner-menus li.active {
+  background: rgb(var(--primary-6));
+}
+[mine-skin="businessGray"] .layout-columns-left-panel .menu-title {
+  height: 51px;
+  padding-left: 10px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #2c3643;
+  border-bottom: none;
+}
+[mine-skin="businessGray"] .layout-columns-right-panel,
+[mine-skin="businessGray"] .layout-columns-right-panel .layout-header {
+  background-color: #2c3643;
+  box-shadow: none;
+}
+[mine-skin="businessGray"] .layout-columns-right-panel .work-area,
+[mine-skin="businessGray"] .layout-columns-right-panel .layout-header .work-area {
+  height: calc(100% - 87px);
+}
+[mine-skin="businessGray"] .layout-columns-left-panel .sider {
+  background-color: #20262e;
+}
+[mine-skin="businessGray"] .tags a {
+  border-radius: 0;
+}
+[mine-skin="businessGray"] .tags a.active {
+  background-color: #555;
+}
+.sys-menus .arco-trigger-popup .icon {
+  fill: var(--color-text-1);
+}
+[mine-skin="businessGray"][arco-theme="dark"] .arco-trigger-menu .arco-trigger-menu-has-icon .arco-trigger-menu-icon {
+  fill: #fff;
+}
+
